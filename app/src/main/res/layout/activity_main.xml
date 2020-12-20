@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorSecondary"
+    android:visibility="visible"
+    tools:context=".MainActivity">
+
+    <ImageButton
+        android:id="@+id/setup_btn"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/btn_control"
+        android:onClick="OnButtonClick"
+        android:scaleType="center"
+        android:shadowColor="#A9000000"
+        android:shadowRadius="3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.045"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@mipmap/add" />
+
+    <ImageButton
+        android:id="@+id/stngs_btn"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/btn_control"
+        android:onClick="OnButtonClick"
+        android:scaleType="center"
+        android:shadowColor="#A9000000"
+        android:shadowRadius="3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/setup_btn"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@mipmap/stngs" />
+
+    <ImageButton
+        android:id="@+id/toggle_btn"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/btn_control"
+        android:onClick="OnButtonClick"
+        android:orientation="horizontal"
+        android:scaleType="center"
+        android:shadowColor="#A9000000"
+        android:shadowRadius="3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.954"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@mipmap/off" />
+
+    <EditText
+        android:id="@+id/ip_address"
+        android:inputType="text"
+        android:maxLength="15"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="14dp"
+        android:background="@drawable/btn_control"
+        android:cursorVisible="true"
+        android:fontFamily="@font/assistant_bold"
+        android:gravity="center"
+        android:hint="@string/ip_hint"
+        android:shadowColor="#A9000000"
+        android:shadowRadius="3"
+        android:singleLine="true"
+        android:text=""
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#FFFFFF"
+        android:textSize="20sp"
+        android:typeface="normal"
+        app:layout_constraintEnd_toStartOf="@+id/toggle_btn"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/stngs_btn"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ListView
+        android:id="@+id/listoflights"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="90dp"
+        android:background="@color/colorSecondary2"
+        android:longClickable="false"
+        android:overScrollHeader="@color/colorSecondary"
+        android:scrollbarSize="5dp"
+        android:scrollbarThumbHorizontal="@color/colorSecondary"
+        android:scrollbarThumbVertical="@color/colorSecondary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+    </ListView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

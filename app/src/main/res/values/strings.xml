@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">lights</string>
+    <string name="setup_btn">ADD LIGHT</string>
+    <string name="stngs_btn">SETTINGS</string>
+    <string name="ip_hint">IP address</string>
+    <string name="name_hint">name</string>
+    <string name="id_hint">id</string>
+    <string name="type_hint">type</string>
+    <string name="set_btn">SET</string>
+    <string name="submit_btn">submit</string>
+    <string name="create_text">create new light</string>
+    <string name="settings_text">edit light</string>
+    <string name="br_text">brightness</string>
+    <string name="md_text">mode</string>
+    <string name="r_text">r</string>
+    <string name="temperature_text">temperature</string>
+    <string name="g_text">g</string>
+    <string name="b_text">b</string>
+    <string name="preset_text">presets</string>
+</resources>

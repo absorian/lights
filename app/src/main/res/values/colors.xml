@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#f7cdad</color>
+    <color name="colorPrimarydarker">#e0b594</color>
+    <color name="colorPrimaryDark">#2a324b</color>
+    <color name="colorAccent">#767b91</color>
+    <color name="colorSecondary">#c7ccdb</color>
+    <color name="colorSecondary2">#e1e5ee</color>
+    <color name="colorOn">#A640F99B</color>
+    <color name="colorOff">#A661707d</color>
+    <color name="transparent">#00000000</color>
+</resources>
